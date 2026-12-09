@@ -3,6 +3,12 @@
 A from-scratch implementation of a GPT-style Transformer Language Model using PyTorch.
 
 ---
+## Architecture
+
+Explore the interactive architecture diagram to understand
+the codebase, model components, and their relationships.
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/jayanthchundru/gpt-from-scratch)
 
 ## Features
 
